@@ -6,7 +6,7 @@
 
 这是一个面向 `2HPico` 和 `2HPico DSP` Eurorack 模块的脚本仓库，源码位于 `Sketches/`。
 该仓库带有一个用户友好的 Web 客户端，可以浏览模块说明、编辑采样、选择最多 6 个功能加入 Bootloader 槽位.
-点击链接在线使用: https://cob333.github.io/Pico-Eurorack/Client/
+点击链接在线使用: https://fmthings.github.io/Pico-Eurorack/Client/
 
 这是 2HPico 与 2HPico DSP 的一套二次开发脚本集合，原始仓库见：
 https://github.com/rheslip/2HPico-DSP-Sketches;
@@ -19,7 +19,7 @@ https://github.com/rheslip/2HPico-Sketches;
 为 Pico 与 PicoFX sketch 提供统一的文件结构；
 
 ## Web 客户端
-1. 在线使用: https://cob333.github.io/Pico-Eurorack/Client/
+1. 在线使用: https://fmthings.github.io/Pico-Eurorack/Client/
 2. 本地部署: 见下文 `启动` 与 `使用流程`。
   客户端位于 `Client/`，后端会调用 `Bootloader/Tools/pico_boot_apps.py` 编译选中的 sketch，并把 Bootloader selector 与多个 app slot 打包成一个 `.uf2` 文件。
   在仓库根目录运行以下命令，之后在：http://127.0.0.1:8765/ 浏览客户端。

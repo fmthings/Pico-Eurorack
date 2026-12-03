@@ -6,7 +6,7 @@
 
 Arduino sketches for `2HPico` and `2HPico DSP` Eurorack modules; source code lives in `Sketches/`.
 This repository also includes a friendly Web client for browsing module descriptions, editing sampler content, selecting up to 6 Bootloader app slots, and generating firmware; 
-Click the link to use online: https://cob333.github.io/Pico-Eurorack/Client/
+Click the link to use online: https://fmthings.github.io/Pico-Eurorack/Client/
 
 This is an alternative set of sketches for the 2HPico and 2HPico DSP modules by rich hesslip. See the original sketches at: 
 https://github.com/rheslip/2HPico-DSP-Sketches; 
@@ -19,7 +19,7 @@ more color options;
 Unified file structure for both Pico and PicoFX sketches;
 
 ## Web Client
-1. Online Usage: https://cob333.github.io/Pico-Eurorack/Client/
+1. Online Usage: https://fmthings.github.io/Pico-Eurorack/Client/
 2. Local Usage: The client lives in `Client/`. Its backend calls `Bootloader/Tools/pico_boot_apps.py` to compile the selected sketches, then packages the Bootloader selector and app slots into one `.uf2` file.
   From the repository root, then open the client in your browser at: http://127.0.0.1:8765/
 
